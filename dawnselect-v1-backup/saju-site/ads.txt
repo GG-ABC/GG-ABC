@@ -1,0 +1,4 @@
+# ads.txt — 새벽잡화점(https://dawnselect.com/)
+#
+# Google AdSense 게시자 확인용 ads.txt (2026-12-18 반영)
+google.com, pub-2109565681802973, DIRECT, f08c47fec0942fa0
