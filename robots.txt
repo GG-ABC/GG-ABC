@@ -1,0 +1,3 @@
+# 새벽잡화점 공식 스토어는 https://dawnselect.com/ 에서 운영합니다.
+User-agent: *
+Disallow: /
